@@ -80,7 +80,6 @@ export default function Login({ status, canResetPassword }: LoginProps) {
                                 />
                                 <Label htmlFor="remember">Remember me</Label>
                             </div>
-
                             <Button
                                 type="submit"
                                 className="mt-4 w-full"
@@ -94,6 +93,9 @@ export default function Login({ status, canResetPassword }: LoginProps) {
                                 Log in
                             </Button>
                         </div>
+                        <Button asChild className="mt-4 w-full">
+                            <a href="/auth/google">Sign In With Google</a>
+                        </Button>
 
                         <div className="text-center text-sm text-muted-foreground">
                             Don't have an account?{' '}
